@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Kumar Thakur — AI, Data Science & Web Portfolio</title>
+  <meta name="description" content="Portfolio of Sahil Kumar Thakur — B.Tech student at JECRC Jaipur passionate about Artificial Intelligence, Data Science, Web Development, and Competitive Programming." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Full-Viewport Interactive Neural Constellation Canvas -->
+  <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Mesh Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand magnetic" aria-label="Sahil Kumar Thakur Home">
+        <span class="brand-mark">&lt;SKT/&gt;</span>
+        <span class="brand-name">Sahil Thakur</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Journey</a>
+        <a href="#awards" class="nav-link" data-section="awards">Honors</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn magnetic" id="terminalToggle" type="button" title="Open Interactive Terminal (Ctrl+K)" aria-label="Open Interactive Terminal">
+          <span class="mono-tag">&gt;_</span>
+          <span class="btn-label-sm">Cmd</span>
+        </button>
+        <button class="icon-btn magnetic" id="fxToggle" type="button" title="Toggle Dynamic FX Intensity" aria-label="Toggle Dynamic FX Intensity">
+          <span class="fx-dot" aria-hidden="true"></span>
+          <span class="btn-label-sm" id="fxLabel">FX: High</span>
+        </button>
+        <button class="icon-btn magnetic" id="themeToggle" type="button" title="Switch Theme" aria-label="Switch Light/Dark Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech (2026–2030) · JECRC Jaipur · Open to Real-World Projects</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text scramble-text" data-text="Sahil Kumar Thakur">Sahil Kumar Thakur</span>
+          </h1>
+
+          <div class="role-rotator" aria-live="polite">
+            <span class="role-prefix mono-tag">~/focus $</span>
+            <span class="typed-role" id="typedRole">AI &amp; Data Science Enthusiast</span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-description">
+            Stepping into the next phase of engineering—eager to dive deep into
+            <strong>Artificial Intelligence</strong>, <strong>Data Science</strong>, and emerging technologies.
+            I enjoy building practical web applications, writing foundational logic in C &amp; Python, and creating scalable tools.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass magnetic">
+              <span>Get in Touch</span>
+            </a>
+            <button type="button" class="btn btn-outline magnetic" id="heroTerminalBtn">
+              <span class="mono-tag">&gt;_</span>
+              <span>Interactive Shell</span>
+            </button>
+          </div>
+
+          <div class="hero-quick-meta">
+            <button type="button" class="meta-chip copy-trigger" data-copy="sahilkumarthakur202627@gmail.com" data-label="Email">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>sahilkumarthakur202627@gmail.com</span>
+            </button>
+            <button type="button" class="meta-chip copy-trigger" data-copy="+91 8905938588" data-label="Phone">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>+91 8905938588</span>
+            </button>
+            <span class="meta-chip static-chip">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Jaipur, India</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Floating Telemetry Card -->
+        <div class="hero-visual" data-reveal>
+          <div class="holo-card tilt-card spotlight-card" data-tilt>
+            <div class="holo-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-tag">sahil_profile.json</span>
+              <span class="badge-live">ONLINE</span>
+            </div>
+
+            <div class="holo-code">
+              <pre><code><span class="c-punct">{</span>
+  <span class="c-key">"name"</span>: <span class="c-str">"Sahil Kumar Thakur"</span>,
+  <span class="c-key">"location"</span>: <span class="c-str">"Jaipur, Rajasthan"</span>,
+  <span class="c-key">"degree"</span>: <span class="c-str">"B.Tech (2026–2030)"</span>,
+  <span class="c-key">"institute"</span>: <span class="c-str">"JECRC Jaipur"</span>,
+  <span class="c-key">"focus"</span>: <span class="c-punct">[</span>
+    <span class="c-str">"Artificial Intelligence"</span>,
+    <span class="c-str">"Data Science"</span>,
+    <span class="c-str">"Web Development"</span>
+  <span class="c-punct">]</span>,
+  <span class="c-key">"exams"</span>: <span class="c-punct">{</span>
+    <span class="c-key">"JEE_Mains"</span>: <span class="c-num">93.54</span>,
+    <span class="c-key">"JEE_Adv_Marks"</span>: <span class="c-num">91</span>,
+    <span class="c-key">"NFSU_Cyber"</span>: <span class="c-bool">true</span>
+  <span class="c-punct">}</span>
+<span class="c-punct">}</span></code></pre>
+            </div>
+
+            <div class="holo-footer">
+              <div class="signal-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="mono-tag">Move cursor to interact with field</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span></span></span>
+        <span class="mono-tag">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- Animated Key Metrics & Career Objective -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow mono-tag">01 // OVERVIEW &amp; METRICS</span>
+          <h2 class="section-title scramble-text" data-text="Driven by Curiosity &amp; Execution">Driven by Curiosity &amp; Execution</h2>
+          <p class="section-subtitle">
+            Combining strong analytical foundations from national competitive exams with hands-on web builds,
+            AI-assisted engineering workflows, and structured C &amp; Python problem solving.
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card spotlight-card tilt-card" data-reveal>
+            <div class="metric-top">
+              <span class="mono-tag">JEE MAINS</span>
+              <span class="metric-badge">Percentile</span>
+            </div>
+            <div class="metric-value">
+              <span class="counter" data-target="93.54" data-decimals="2">0</span><span class="unit">%</span>
+            </div>
+            <p class="metric-desc">Strong quantitative &amp; analytical rank percentile across national engineering entrance.</p>
+            <div class="metric-bar"><span style="--fill: 93.54%"></span></div>
+          </article>
+
+          <article class="metric-card spotlight-card tilt-card" data-reveal>
+            <div class="metric-top">
+              <span class="mono-tag">JEE ADVANCED</span>
+              <span class="metric-badge">Score</span>
+            </div>
+            <div class="metric-value">
+              <span class="counter" data-target="91" data-decimals="0">0</span><span class="unit"> pts</span>
+            </div>
+            <p class="metric-desc">Demonstrated deep problem-solving endurance under multi-concept exam pressure.</p>
+            <div class="metric-bar"><span style="--fill: 78%"></span></div>
+          </article>
+
+          <article class="metric-card spotlight-card tilt-card" data-reveal>
+            <div class="metric-top">
+              <span class="mono-tag">CLASS XII · CBSE</span>
+              <span class="metric-badge">Science</span>
+            </div>
+            <div class="metric-value">
+              <span class="counter" data-target="88.00" data-decimals="2">0</span><span class="unit">%</span>
+            </div>
+            <p class="metric-desc">Maheshwari Public School, Jaipur (2025) · Awarded Best Reader in Class 12th.</p>
+            <div class="metric-bar"><span style="--fill: 88%"></span></div>
+          </article>
+
+          <article class="metric-card spotlight-card tilt-card" data-reveal>
+            <div class="metric-top">
+              <span class="mono-tag">NFSU ENTRANCE</span>
+              <span class="metric-badge">Qualified</span>
+            </div>
+            <div class="metric-value">
+              <span class="text-stat">Cracked</span>
+            </div>
+            <p class="metric-desc">Cleared National Forensic Sciences University Cybersecurity Admission Entrance Exam.</p>
+            <div class="metric-bar"><span style="--fill: 100%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section with Filter Tabs, 3D Tilt, and Interactive Modals -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row" data-reveal>
+          <div>
+            <span class="section-eyebrow mono-tag">02 // SELECTED WORK</span>
+            <h2 class="section-title scramble-text" data-text="Projects &amp; Engineering Builds">Projects &amp; Engineering Builds</h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill active" type="button" data-filter="all" role="tab" aria-selected="true">All Builds</button>
+            <button class="filter-pill" type="button" data-filter="web" role="tab" aria-selected="false">Web Apps</button>
+            <button class="filter-pill" type="button" data-filter="ai-workflow" role="tab" aria-selected="false">AI-Assisted</button>
+            <button class="filter-pill" type="button" data-filter="c-logic" role="tab" aria-selected="false">C &amp; Logic</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: EdixPro -->
+          <article class="project-card spotlight-card tilt-card" data-categories="web ai-workflow" data-skills="web development,gemini,claude" data-reveal>
+            <div class="project-glow" aria-hidden="true"></div>
+            <div class="project-header">
+              <span class="project-date mono-tag">OCT 2026</span>
+              <span class="project-type">College Club Tool</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://luminary-studio-ai-native-video-creation-nle.ai.studio" target="_blank" rel="noopener noreferrer" class="project-title-link">
+                <span>EdixPro</span>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-summary">
+              Beginner-friendly video editing web application designed specifically for college club members getting started with video editing.
+            </p>
+            <ul class="project-highlights">
+              <li>Collected user requirements directly from club beginners on editing needs.</li>
+              <li>Built using Google AI Studio &amp; Claude-assisted iterative development.</li>
+              <li>Maintained continuously with regular issue tracking and bug fixes.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Google AI Studio</span>
+              <span class="tag">Claude</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="card-action-btn open-modal-btn" data-project="edixpro">
+                <span>Inspect Case Study</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <a href="https://luminary-studio-ai-native-video-creation-nle.ai.studio" target="_blank" rel="noopener noreferrer" class="live-link-pill magnetic">
+                <span>Live App</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Anjali Textile Jaipur -->
+          <article class="project-card spotlight-card tilt-card" data-categories="web ai-workflow" data-skills="web development,gemini,claude" data-reveal>
+            <div class="project-glow" aria-hidden="true"></div>
+            <div class="project-header">
+              <span class="project-date mono-tag">SEP 2026</span>
+              <span class="project-type">Business Website</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://anjali-textile-jaipur.ai.studio/" target="_blank" rel="noopener noreferrer" class="project-title-link">
+                <span>Anjali Textile Jaipur</span>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-summary">
+              Digital business and product showcase platform tailored for a local Jaipur textile enterprise to present its catalog online.
+            </p>
+            <ul class="project-highlights">
+              <li>Conducted initial discovery on business operations and product offerings.</li>
+              <li>Engineered cleanly using Google AI Studio and Claude workflows.</li>
+              <li>Provided ongoing site maintenance and routine issue resolution.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Product Showcase</span>
+              <span class="tag">Maintenance</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="card-action-btn open-modal-btn" data-project="anjali">
+                <span>Inspect Case Study</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <a href="https://anjali-textile-jaipur.ai.studio/" target="_blank" rel="noopener noreferrer" class="live-link-pill magnetic">
+                <span>Live Site</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Saloni Commerce -->
+          <article class="project-card spotlight-card tilt-card" data-categories="web ai-workflow" data-skills="web development,gemini,claude" data-reveal>
+            <div class="project-glow" aria-hidden="true"></div>
+            <div class="project-header">
+              <span class="project-date mono-tag">AUG 2026</span>
+              <span class="project-type">Commerce Web</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://saloni-textile.ai.studio/" target="_blank" rel="noopener noreferrer" class="project-title-link">
+                <span>Saloni Commerce</span>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-summary">
+              Dedicated business website created to organize commercial product information and establish a dependable web presence.
+            </p>
+            <ul class="project-highlights">
+              <li>Gathered business structure and product data prior to architecture.</li>
+              <li>Built rapidly with Google AI Studio &amp; Claude for clean UI delivery.</li>
+              <li>Monitored regularly to catch and resolve production issues promptly.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Google AI Studio</span>
+              <span class="tag">Claude</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="card-action-btn open-modal-btn" data-project="saloni">
+                <span>Inspect Case Study</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <a href="https://saloni-textile.ai.studio/" target="_blank" rel="noopener noreferrer" class="live-link-pill magnetic">
+                <span>Live Site</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Academic Projects in C -->
+          <article class="project-card spotlight-card tilt-card" data-categories="c-logic" data-skills="c programming" data-reveal>
+            <div class="project-glow" aria-hidden="true"></div>
+            <div class="project-header">
+              <span class="project-date mono-tag">AUG 2026 – PRESENT</span>
+              <span class="project-type">Foundations &amp; CP</span>
+            </div>
+            <h3 class="project-title">C Language &amp; CP Lab</h3>
+            <p class="project-summary">
+              Ongoing suite of minor C programming projects and logical competitive programming exercises sharpening algorithmic thinking.
+            </p>
+            <ul class="project-highlights">
+              <li>Built multiple minor console utilities &amp; logic modules in C.</li>
+              <li>Practiced structured problem solving and competitive programming (CP).</li>
+              <li>Focused on memory logic, loops, conditionals, and clean code habits.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">C Programming</span>
+              <span class="tag">Competitive Logic</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="card-action-btn open-modal-btn" data-project="c-lab">
+                <span>Inspect Case Study</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Skills Constellation & Proficiency Matrix -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow mono-tag">03 // TECHNICAL TOOLKIT</span>
+          <h2 class="section-title scramble-text" data-text="Skills &amp; AI Stack">Skills &amp; AI Stack</h2>
+          <p class="section-subtitle">
+            Hover or click any skill card to see how it connects to my builds and learning roadmap.
+          </p>
+        </div>
+
+        <!-- Infinite Marquee Ribbon -->
+        <div class="marquee-wrap" aria-hidden="true">
+          <div class="marquee-track">
+            <span>C Programming</span><span class="sep">✦</span>
+            <span>Python</span><span class="sep">✦</span>
+            <span>Web Development</span><span class="sep">✦</span>
+            <span>Gemini</span><span class="sep">✦</span>
+            <span>Claude</span><span class="sep">✦</span>
+            <span>ChatGPT</span><span class="sep">✦</span>
+            <span>Google AI Studio</span><span class="sep">✦</span>
+            <span>Competitive Logic</span><span class="sep">✦</span>
+            <!-- Duplicate for seamless loop -->
+            <span>C Programming</span><span class="sep">✦</span>
+            <span>Python</span><span class="sep">✦</span>
+            <span>Web Development</span><span class="sep">✦</span>
+            <span>Gemini</span><span class="sep">✦</span>
+            <span>Claude</span><span class="sep">✦</span>
+            <span>ChatGPT</span><span class="sep">✦</span>
+            <span>Google AI Studio</span><span class="sep">✦</span>
+            <span>Competitive Logic</span><span class="sep">✦</span>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card spotlight-card" data-skill="C Programming" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">C</div>
+              <div>
+                <h3>C Programming</h3>
+                <span class="skill-cat">Core Systems &amp; CP</span>
+              </div>
+              <span class="skill-pct mono-tag">85%</span>
+            </div>
+            <p>Minor projects, structured algorithms, and competitive programming logic drills.</p>
+            <div class="skill-meter"><span style="--w: 85%"></span></div>
+          </div>
+
+          <div class="skill-card spotlight-card" data-skill="Python" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">Py</div>
+              <div>
+                <h3>Python</h3>
+                <span class="skill-cat">AI &amp; Data Science Track</span>
+              </div>
+              <span class="skill-pct mono-tag">80%</span>
+            </div>
+            <p>Scripting, automation foundations, and stepping stone into AI &amp; Data Science tooling.</p>
+            <div class="skill-meter"><span style="--w: 80%"></span></div>
+          </div>
+
+          <div class="skill-card spotlight-card" data-skill="Web Development" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">&lt;/&gt;</div>
+              <div>
+                <h3>Web Development</h3>
+                <span class="skill-cat">Frontend &amp; Maintenance</span>
+              </div>
+              <span class="skill-pct mono-tag">88%</span>
+            </div>
+            <p>Shipped and maintained real-world websites including EdixPro, Anjali Textile, and Saloni Commerce.</p>
+            <div class="skill-meter"><span style="--w: 88%"></span></div>
+          </div>
+
+          <div class="skill-card spotlight-card" data-skill="Gemini" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">AI</div>
+              <div>
+                <h3>Gemini &amp; Google AI Studio</h3>
+                <span class="skill-cat">AI Engineering Workflow</span>
+              </div>
+              <span class="skill-pct mono-tag">90%</span>
+            </div>
+            <p>Rapid prototyping, iterative web synthesis, and problem exploration using Gemini models.</p>
+            <div class="skill-meter"><span style="--w: 90%"></span></div>
+          </div>
+
+          <div class="skill-card spotlight-card" data-skill="Claude" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">CL</div>
+              <div>
+                <h3>Claude</h3>
+                <span class="skill-cat">Code &amp; Debugging Partner</span>
+              </div>
+              <span class="skill-pct mono-tag">88%</span>
+            </div>
+            <p>Co-building responsive web interfaces, debugging production issues, and code review.</p>
+            <div class="skill-meter"><span style="--w: 88%"></span></div>
+          </div>
+
+          <div class="skill-card spotlight-card" data-skill="ChatGPT" data-reveal>
+            <div class="skill-head">
+              <div class="skill-icon mono-tag">GP</div>
+              <div>
+                <h3>ChatGPT</h3>
+                <span class="skill-cat">Research &amp; Ideation</span>
+              </div>
+              <span class="skill-pct mono-tag">86%</span>
+            </div>
+            <p>Concept breakdown, requirement structuring, and accelerating day-to-day technical research.</p>
+            <div class="skill-meter"><span style="--w: 86%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Milestones Animated Timeline -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow mono-tag">04 // ACADEMIC JOURNEY</span>
+          <h2 class="section-title scramble-text" data-text="Education &amp; Exam Milestones">Education &amp; Exam Milestones</h2>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">2026 – 2030</span>
+                <span class="timeline-pill">Current</span>
+              </div>
+              <h3>B.Tech — Jaipur Engineering College And Research Centre (JECRC)</h3>
+              <p>Pursuing undergraduate engineering with a strong focus on Artificial Intelligence, Data Science, web engineering, and building scalable real-world tools.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">MAY 2025 – JUN 2026</span>
+                <span class="timeline-pill accent">Competitive Exams</span>
+              </div>
+              <h3>JEE Preparation &amp; National Entrance Achievements</h3>
+              <p>Scored <strong>93.54 percentile</strong> in JEE Mains, <strong>91 marks</strong> in JEE Advanced, and cracked the <strong>NFSU Cybersecurity</strong> Admission Entrance Exam.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">2025</span>
+                <span class="timeline-pill">88.00%</span>
+              </div>
+              <h3>Senior Secondary (XII), CBSE — Science</h3>
+              <p>Maheshwari Public School, Sector 5 (Extn) Pratap Nagar, Tonk Road, Sanganer Jaipur. Recognized as Best Reader in School in Class 12th.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="mono-tag">2023</span>
+                <span class="timeline-pill">87.00%</span>
+              </div>
+              <h3>Secondary (X), CBSE</h3>
+              <p>Maheshwari Public School, Sector 5 (Extn) Pratap Nagar, Tonk Road, Sanganer Jaipur. Active participant across quizzes, debates, and athletics.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra-Curriculars & Honors -->
+    <section class="section" id="awards">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow mono-tag">05 // BEYOND CODE</span>
+          <h2 class="section-title scramble-text" data-text="Leadership, Sports &amp; Honors">Leadership, Sports &amp; Honors</h2>
+        </div>
+
+        <div class="awards-grid">
+          <article class="award-card spotlight-card tilt-card" data-reveal>
+            <div class="award-icon" aria-hidden="true">📖</div>
+            <h3>Best Reader Award</h3>
+            <p>Awarded Best Reader in School during Class 12th for consistent intellectual curiosity and reading discipline.</p>
+          </article>
+
+          <article class="award-card spotlight-card tilt-card" data-reveal>
+            <div class="award-icon" aria-hidden="true">🎙️</div>
+            <h3>Quizzes, Debates &amp; Communication</h3>
+            <p>Active communicator who represented and participated in multiple school quizzes and debate competitions.</p>
+          </article>
+
+          <article class="award-card spotlight-card tilt-card" data-reveal>
+            <div class="award-icon" aria-hidden="true">🏅</div>
+            <h3>Inter-School Marathon Medalist</h3>
+            <p>Won a medal in the Inter-School Running Marathon, demonstrating endurance, pacing, and grit.</p>
+          </article>
+
+          <article class="award-card spotlight-card tilt-card" data-reveal>
+            <div class="award-icon" aria-hidden="true">⚡</div>
+            <h3>Inter-School Kho-Kho Medalist</h3>
+            <p>Earned a medal in the Inter-School Kho-Kho Tournament through team coordination and agility.</p>
+          </article>
+
+          <article class="award-card spotlight-card tilt-card" data-reveal>
+            <div class="award-icon" aria-hidden="true">🤝</div>
+            <h3>School Event Volunteering</h3>
+            <p>Contributed volunteer work across school events, supporting logistics, coordination, and teamwork.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper spotlight-card" data-reveal>
+          <div class="contact-info">
+            <span class="section-eyebrow mono-tag">06 // CONNECT</span>
+            <h2 class="section-title">Let's Build Something Impactful</h2>
+            <p>
+              Whether it's an AI/Data Science collaboration, a web application build, or a student tech initiative in Jaipur or remotely,
+              I'd love to connect.
+            </p>
+
+            <div class="contact-cards">
+              <button type="button" class="contact-detail copy-trigger" data-copy="sahilkumarthakur202627@gmail.com" data-label="Email">
+                <span class="c-label mono-tag">EMAIL (CLICK TO COPY)</span>
+                <span class="c-val">sahilkumarthakur202627@gmail.com</span>
+              </button>
+              <button type="button" class="contact-detail copy-trigger" data-copy="+91 8905938588" data-label="Phone">
+                <span class="c-label mono-tag">PHONE (CLICK TO COPY)</span>
+                <span class="c-val">+91 8905938588</span>
+              </button>
+              <div class="contact-detail static">
+                <span class="c-label mono-tag">BASE</span>
+                <span class="c-val">Jaipur, Rajasthan, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Aarav Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Project or Opportunity</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about what you're building..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary magnetic">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <a class="btn btn-glass magnetic" href="mailto:sahilkumarthakur202627@gmail.com?subject=Portfolio%20Inquiry">
+                Open Mail Client
+              </a>
+            </div>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="yearNow">2026</span> Sahil Kumar Thakur · Built with dynamic canvas physics &amp; interactive CSS.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel spotlight-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="mono-tag modal-eyebrow" id="modalDate">OCT 2026</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="modal-subtitle" id="modalRole"></p>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Command Terminal Drawer -->
+  <div class="modal-backdrop" id="terminalModal" role="dialog" aria-modal="true" aria-labelledby="terminalTitle" hidden>
+    <div class="terminal-window">
+      <div class="terminal-topbar">
+        <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="mono-tag" id="terminalTitle">sahil@jecrc-portfolio: ~ (Interactive Shell)</span>
+        <button type="button" class="modal-close" id="terminalClose" aria-label="Close terminal">✕</button>
+      </div>
+      <div class="terminal-output" id="terminalOutput" aria-live="polite"></div>
+      <form class="terminal-input-row" id="terminalForm">
+        <span class="mono-tag prompt">guest@sahil:~$</span>
+        <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="Type 'help', 'skills', 'projects', 'exams', 'theme', or 'fx'..." aria-label="Terminal command input" />
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
